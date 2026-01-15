@@ -1,0 +1,545 @@
+---
+import Layout from '../layouts/Layout.astro';
+
+const screenshots = [
+  { src: '/images/screenshot-journal.png', label: 'Dream Journal' },
+  { src: '/images/screenshot-insights.png', label: 'Insights' },
+  { src: '/images/screenshot-horoscope.png', label: 'Horoscope' },
+  { src: '/images/screenshot-alarms.png', label: 'Alarms' },
+  { src: '/images/screenshot-settings.png', label: 'Settings' },
+];
+
+const features = [
+  {
+    icon: '🌙',
+    title: 'Capture every detail',
+    description: 'Log your dreams with moods, sleep quality, and tags. Search and filter to spot patterns.',
+  },
+  {
+    icon: '✨',
+    title: 'AI that gets you',
+    description: "Get personalized dream interpretations powered by AI. Finally understand what that weird flying dream meant.",
+  },
+  {
+    icon: '🔮',
+    title: 'Dreams meet the stars',
+    description: "Daily horoscopes that actually connect to your dream life. It's like astrology, but personal.",
+  },
+  {
+    icon: '⏰',
+    title: 'Never forget a dream',
+    description: 'Wake up to gentle reminders. Capture dreams while they\'re fresh, before they fade away.',
+  },
+];
+
+const steps = [
+  { icon: '📝', title: 'Wake up, write it down', description: 'Quick capture before your dream fades' },
+  { icon: '🤖', title: 'Let AI decode it', description: 'Tap for instant interpretations and insights' },
+  { icon: '📊', title: 'Discover patterns', description: 'Track themes, moods, and sleep over time' },
+];
+---
+
+<Layout title="DreamerAI - AI-Powered Dream Journal">
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="stars" id="stars"></div>
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Your dreams are trying to tell you something</h1>
+        <p class="hero-subtitle">
+          DreamerAI helps you capture, understand, and learn from your dreams with AI-powered insights
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+            </svg>
+            Download for iOS
+          </a>
+          <a href="#" class="btn btn-secondary">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M3 20.5v-17c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v17c0 .83-.67 1.5-1.5 1.5S3 21.33 3 20.5zm14.88-8.36L5.24 3.27A1.5 1.5 0 0 0 3 4.5v15a1.5 1.5 0 0 0 2.24 1.3l12.64-8.87a1.5 1.5 0 0 0 0-2.46z"/>
+            </svg>
+            Download for Android
+          </a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <div class="device-frame animate-float">
+          <img src="/images/screenshot-journal.png" alt="DreamerAI Dream Journal" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Screenshots Carousel -->
+  <section class="screenshots">
+    <div class="container">
+      <h2 class="section-title">See it in action</h2>
+      <div class="screenshots-scroll">
+        {screenshots.map((screenshot) => (
+          <div class="screenshot-item">
+            <div class="device-frame device-frame-small">
+              <img src={screenshot.src} alt={screenshot.label} loading="lazy" />
+            </div>
+            <p class="screenshot-label">{screenshot.label}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features">
+    <div class="container">
+      <h2 class="section-title">Everything you need to decode your dreams</h2>
+      <div class="features-grid">
+        {features.map((feature) => (
+          <div class="feature-card">
+            <span class="feature-icon">{feature.icon}</span>
+            <h3>{feature.title}</h3>
+            <p>{feature.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="how-it-works">
+    <div class="container">
+      <h2 class="section-title">How it works</h2>
+      <p class="section-subtitle">Three simple steps to unlock your dream insights</p>
+      <div class="steps">
+        {steps.map((step, index) => (
+          <div class="step">
+            <div class="step-number">{index + 1}</div>
+            <span class="step-icon">{step.icon}</span>
+            <h3>{step.title}</h3>
+            <p>{step.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="cta">
+    <div class="stars" id="stars-cta"></div>
+    <div class="container cta-content">
+      <h2>Ready to unlock your dreams?</h2>
+      <p>Free to download. Your subconscious will thank you.</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-primary btn-large">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+          </svg>
+          Download for iOS
+        </a>
+        <a href="#" class="btn btn-secondary btn-large">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M3 20.5v-17c0-.83.67-1.5 1.5-1.5s1.5.67 1.5 1.5v17c0 .83-.67 1.5-1.5 1.5S3 21.33 3 20.5zm14.88-8.36L5.24 3.27A1.5 1.5 0 0 0 3 4.5v15a1.5 1.5 0 0 0 2.24 1.3l12.64-8.87a1.5 1.5 0 0 0 0-2.46z"/>
+          </svg>
+          Download for Android
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <span class="footer-logo">🌙 DreamerAI</span>
+        <p>Made with 🌙 by Silicon Dreams</p>
+      </div>
+      <nav class="footer-links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Contact</a>
+      </nav>
+      <p class="footer-copyright">&copy; 2026 Silicon Dreams. All rights reserved.</p>
+    </div>
+  </footer>
+</Layout>
+
+<style>
+  /* Hero Section */
+  .hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(180deg, #1e1b4b 0%, #0f0d1a 100%);
+    overflow: hidden;
+    padding-top: 2rem;
+  }
+
+  .hero-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+  }
+
+  .hero-text {
+    z-index: 1;
+  }
+
+  .hero-text h1 {
+    margin-bottom: 1.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-subtitle {
+    font-size: 1.25rem;
+    margin-bottom: 2rem;
+    color: #a1a1aa;
+    max-width: 500px;
+  }
+
+  .hero-buttons {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .hero-image {
+    display: flex;
+    justify-content: center;
+    z-index: 1;
+  }
+
+  .hero-image .device-frame {
+    max-width: 280px;
+  }
+
+  /* Screenshots Section */
+  .screenshots {
+    background: var(--color-bg-dark);
+    padding: 6rem 0;
+  }
+
+  .section-title {
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+  .section-subtitle {
+    text-align: center;
+    color: var(--color-text-muted);
+    margin-bottom: 3rem;
+  }
+
+  .screenshots-scroll {
+    display: flex;
+    gap: 2rem;
+    overflow-x: auto;
+    padding: 2rem 0;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .screenshots-scroll::-webkit-scrollbar {
+    display: none;
+  }
+
+  .screenshot-item {
+    flex: 0 0 auto;
+    scroll-snap-align: center;
+    text-align: center;
+  }
+
+  .device-frame-small {
+    width: 200px;
+    padding: 8px;
+    border-radius: 28px;
+    transition: transform 0.3s ease;
+  }
+
+  .device-frame-small::before {
+    width: 50px;
+    height: 16px;
+    top: 8px;
+  }
+
+  .device-frame-small img {
+    border-radius: 20px;
+  }
+
+  .device-frame-small:hover {
+    transform: translateY(-8px);
+  }
+
+  .screenshot-label {
+    margin-top: 1rem;
+    font-weight: 500;
+    color: var(--color-purple-400);
+  }
+
+  /* Features Section */
+  .features {
+    background: linear-gradient(180deg, var(--color-bg-dark) 0%, var(--color-bg-mid) 100%);
+    padding: 6rem 0;
+  }
+
+  .features .section-title {
+    margin-bottom: 3rem;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+  }
+
+  .feature-card {
+    background: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+  }
+
+  .feature-card:hover {
+    background: rgba(255, 255, 255, 0.06);
+    border-color: rgba(139, 92, 246, 0.3);
+    transform: translateY(-4px);
+  }
+
+  .feature-icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 1rem;
+  }
+
+  .feature-card h3 {
+    margin-bottom: 0.75rem;
+    color: white;
+  }
+
+  .feature-card p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+
+  /* How It Works */
+  .how-it-works {
+    background: var(--color-bg-mid);
+    padding: 6rem 0;
+  }
+
+  .how-it-works .section-title {
+    margin-bottom: 0.5rem;
+  }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+    position: relative;
+  }
+
+  .step {
+    text-align: center;
+    padding: 2rem;
+    position: relative;
+  }
+
+  .step-number {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 32px;
+    height: 32px;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.875rem;
+  }
+
+  .step-icon {
+    font-size: 3rem;
+    display: block;
+    margin: 1.5rem 0 1rem;
+  }
+
+  .step h3 {
+    margin-bottom: 0.5rem;
+    color: white;
+  }
+
+  .step p {
+    font-size: 0.95rem;
+  }
+
+  /* CTA Section */
+  .cta {
+    position: relative;
+    background: linear-gradient(180deg, var(--color-bg-mid) 0%, #1e1b4b 50%, var(--color-bg-dark) 100%);
+    padding: 8rem 0;
+    text-align: center;
+    overflow: hidden;
+  }
+
+  .cta-content {
+    position: relative;
+    z-index: 1;
+  }
+
+  .cta h2 {
+    margin-bottom: 1rem;
+    background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .cta p {
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn-large {
+    padding: 1.125rem 2.5rem;
+    font-size: 1.1rem;
+  }
+
+  /* Footer */
+  .footer {
+    background: var(--color-bg-dark);
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 3rem 0;
+  }
+
+  .footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: center;
+  }
+
+  .footer-logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+
+  .footer-brand p {
+    margin-top: 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 2rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .footer-links a {
+    color: var(--color-text-muted);
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition: color 0.2s ease;
+  }
+
+  .footer-links a:hover {
+    color: var(--color-purple-400);
+  }
+
+  .footer-copyright {
+    font-size: 0.8rem;
+    color: var(--color-text-subtle);
+  }
+
+  /* Mobile Responsiveness */
+  @media (max-width: 900px) {
+    .hero-content {
+      grid-template-columns: 1fr;
+      text-align: center;
+      gap: 3rem;
+    }
+
+    .hero-text {
+      order: 1;
+    }
+
+    .hero-image {
+      order: 0;
+    }
+
+    .hero-subtitle {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero-buttons {
+      justify-content: center;
+    }
+
+    .hero-image .device-frame {
+      max-width: 220px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .hero-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .btn {
+      width: 100%;
+      max-width: 280px;
+      justify-content: center;
+    }
+
+    .cta-buttons {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .device-frame-small {
+      width: 160px;
+    }
+  }
+</style>
+
+<script>
+  // Generate random stars
+  function createStars(containerId: string, count: number) {
+    const container = document.getElementById(containerId);
+    if (!container) return;
+
+    for (let i = 0; i < count; i++) {
+      const star = document.createElement('div');
+      star.className = 'star';
+      star.style.left = Math.random() * 100 + '%';
+      star.style.top = Math.random() * 100 + '%';
+      star.style.animationDelay = Math.random() * 3 + 's';
+      star.style.opacity = (Math.random() * 0.5 + 0.2).toString();
+      container.appendChild(star);
+    }
+  }
+
+  createStars('stars', 50);
+  createStars('stars-cta', 30);
+</script>
