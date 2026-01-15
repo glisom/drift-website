@@ -1,0 +1,174 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Privacy Policy - DreamerAI">
+  <main class="legal-page">
+    <div class="container">
+      <a href="/" class="back-link">← Back to Home</a>
+
+      <h1>Privacy Policy</h1>
+      <p class="last-updated">Last updated: January 14, 2026</p>
+
+      <section>
+        <h2>Hey there, dreamer 👋</h2>
+        <p>
+          We take your privacy seriously—your dreams are personal, and we want you to feel safe sharing them with DreamerAI.
+          Here's the straight-forward version of how we handle your data.
+        </p>
+      </section>
+
+      <section>
+        <h2>What We Collect</h2>
+        <ul>
+          <li><strong>Account info:</strong> Email address and password (if you create an account)</li>
+          <li><strong>Dream entries:</strong> The dreams you record, including titles, content, moods, tags, and sleep quality</li>
+          <li><strong>App usage:</strong> How you interact with the app (to make it better, not to be creepy)</li>
+          <li><strong>Device info:</strong> Basic stuff like device type and OS version for debugging</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>How We Use Your Data</h2>
+        <ul>
+          <li>To provide AI-powered dream interpretations and insights</li>
+          <li>To generate personalized horoscopes based on your dreams</li>
+          <li>To sync your data across devices</li>
+          <li>To improve the app and fix bugs</li>
+          <li>To send you dream reminders (only if you want them!)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>AI & Your Dreams</h2>
+        <p>
+          When you request an interpretation, your dream content is sent to AI services (OpenAI/Anthropic) to generate insights.
+          These services process your data according to their privacy policies. We don't use your dreams to train AI models.
+        </p>
+      </section>
+
+      <section>
+        <h2>Data Storage & Security</h2>
+        <p>
+          Your data is stored securely using Supabase with encryption at rest and in transit.
+          We use industry-standard security practices to protect your information.
+        </p>
+      </section>
+
+      <section>
+        <h2>Your Rights</h2>
+        <p>You can:</p>
+        <ul>
+          <li>Export all your dream data anytime</li>
+          <li>Delete your account and all associated data</li>
+          <li>Opt out of analytics</li>
+          <li>Disable notifications</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Third-Party Services</h2>
+        <p>We use these services to make DreamerAI work:</p>
+        <ul>
+          <li><strong>Supabase:</strong> Database and authentication</li>
+          <li><strong>OpenAI/Anthropic:</strong> AI dream interpretations</li>
+          <li><strong>RevenueCat:</strong> Subscription management</li>
+          <li><strong>Sentry:</strong> Error tracking (to fix bugs faster)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Changes to This Policy</h2>
+        <p>
+          If we make significant changes, we'll let you know through the app.
+          We won't suddenly start selling your dreams to advertisers (we promise).
+        </p>
+      </section>
+
+      <section>
+        <h2>Questions?</h2>
+        <p>
+          Reach out at <a href="mailto:privacy@dreamerai.app">privacy@dreamerai.app</a> and we'll get back to you.
+        </p>
+      </section>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .legal-page {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #1e1b4b 0%, #0f0d1a 20%);
+    padding: 4rem 0;
+  }
+
+  .container {
+    max-width: 800px;
+  }
+
+  .back-link {
+    display: inline-block;
+    color: var(--color-purple-400);
+    text-decoration: none;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+  }
+
+  .back-link:hover {
+    color: var(--color-purple-500);
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .last-updated {
+    color: var(--color-text-subtle);
+    font-size: 0.875rem;
+    margin-bottom: 3rem;
+  }
+
+  section {
+    margin-bottom: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    color: white;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  ul {
+    color: var(--color-text-muted);
+    padding-left: 1.5rem;
+    line-height: 2;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+
+  strong {
+    color: white;
+  }
+
+  a {
+    color: var(--color-purple-400);
+  }
+
+  a:hover {
+    color: var(--color-purple-500);
+  }
+</style>

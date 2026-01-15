@@ -1,0 +1,206 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Terms of Service - DreamerAI">
+  <main class="legal-page">
+    <div class="container">
+      <a href="/" class="back-link">← Back to Home</a>
+
+      <h1>Terms of Service</h1>
+      <p class="last-updated">Last updated: January 14, 2026</p>
+
+      <section>
+        <h2>Welcome to DreamerAI! 🌙</h2>
+        <p>
+          By using DreamerAI, you agree to these terms. We've tried to keep them readable and fair.
+          If something doesn't make sense, just ask us.
+        </p>
+      </section>
+
+      <section>
+        <h2>Using DreamerAI</h2>
+        <p>You agree to:</p>
+        <ul>
+          <li>Be at least 13 years old (or have parental consent)</li>
+          <li>Provide accurate account information</li>
+          <li>Keep your login credentials secure</li>
+          <li>Use the app for personal, non-commercial purposes</li>
+          <li>Not try to break, hack, or reverse-engineer the app</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Your Content</h2>
+        <p>
+          Your dreams belong to you. We don't claim ownership of the content you create.
+          However, by using our AI interpretation features, you grant us permission to process your dream content
+          through our AI services to provide you with insights.
+        </p>
+      </section>
+
+      <section>
+        <h2>Subscriptions & Payments</h2>
+        <ul>
+          <li>Free tier includes limited AI interpretations per month</li>
+          <li>Premium subscriptions are billed through the App Store or Google Play</li>
+          <li>Subscriptions auto-renew unless cancelled 24 hours before the renewal date</li>
+          <li>Refunds are handled by Apple/Google according to their policies</li>
+          <li>We may change pricing with notice—existing subscribers keep their rate until renewal</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>AI Interpretations</h2>
+        <p>
+          Our AI-powered interpretations are for entertainment and self-reflection purposes only. They are not:
+        </p>
+        <ul>
+          <li>Medical advice</li>
+          <li>Psychological diagnosis or treatment</li>
+          <li>Professional counseling</li>
+          <li>Predictions of the future</li>
+        </ul>
+        <p>
+          If you're experiencing mental health concerns, please consult a qualified professional.
+        </p>
+      </section>
+
+      <section>
+        <h2>What We Promise</h2>
+        <ul>
+          <li>We'll do our best to keep the app running smoothly</li>
+          <li>We'll protect your data with reasonable security measures</li>
+          <li>We'll be transparent about changes to the service</li>
+          <li>We'll respond to support requests in a reasonable timeframe</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>What We Don't Promise</h2>
+        <p>
+          DreamerAI is provided "as is." We can't guarantee:
+        </p>
+        <ul>
+          <li>100% uptime (though we try!)</li>
+          <li>That AI interpretations will be accurate or meaningful to you</li>
+          <li>That the app will meet all your expectations</li>
+          <li>That we'll never have bugs (we're human too)</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Account Termination</h2>
+        <p>
+          You can delete your account anytime from the app settings. We may suspend or terminate accounts that:
+        </p>
+        <ul>
+          <li>Violate these terms</li>
+          <li>Abuse the service or other users</li>
+          <li>Attempt to circumvent payment or usage limits</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Changes to Terms</h2>
+        <p>
+          We may update these terms occasionally. Significant changes will be communicated through the app.
+          Continuing to use DreamerAI after changes means you accept the new terms.
+        </p>
+      </section>
+
+      <section>
+        <h2>Legal Stuff</h2>
+        <p>
+          These terms are governed by the laws of the United States. Any disputes will be resolved through
+          binding arbitration rather than court (except where prohibited by law).
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact Us</h2>
+        <p>
+          Questions about these terms? Email us at <a href="mailto:legal@dreamerai.app">legal@dreamerai.app</a>
+        </p>
+      </section>
+    </div>
+  </main>
+</Layout>
+
+<style>
+  .legal-page {
+    min-height: 100vh;
+    background: linear-gradient(180deg, #1e1b4b 0%, #0f0d1a 20%);
+    padding: 4rem 0;
+  }
+
+  .container {
+    max-width: 800px;
+  }
+
+  .back-link {
+    display: inline-block;
+    color: var(--color-purple-400);
+    text-decoration: none;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    transition: color 0.2s ease;
+  }
+
+  .back-link:hover {
+    color: var(--color-purple-500);
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+    background: linear-gradient(135deg, #ffffff 0%, #c4b5fd 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .last-updated {
+    color: var(--color-text-subtle);
+    font-size: 0.875rem;
+    margin-bottom: 3rem;
+  }
+
+  section {
+    margin-bottom: 2.5rem;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    color: white;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: var(--color-text-muted);
+    line-height: 1.8;
+    margin-bottom: 1rem;
+  }
+
+  ul {
+    color: var(--color-text-muted);
+    padding-left: 1.5rem;
+    line-height: 2;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+
+  strong {
+    color: white;
+  }
+
+  a {
+    color: var(--color-purple-400);
+  }
+
+  a:hover {
+    color: var(--color-purple-500);
+  }
+</style>
